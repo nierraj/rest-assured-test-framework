@@ -1,0 +1,10 @@
+{
+  "transaction_id": "TXN123456789",
+  "wallet_id": "WLT123456",
+  "amount": 100.00,
+  "currency": "USD",
+  "status": "processed",
+  "bank_account": "ACC987654321",
+  "timestamp": "2024-01-15T10:45:00Z",
+  "remaining_balance": "1150.00"
+}

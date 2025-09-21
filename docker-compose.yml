@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  api-tests:
+    build: .
+    volumes:
+      - ./target:/app/target
+    environment:
+      - MAVEN_OPTS=-Dmaven.repo.local=/app/.m2/repository
+    command: mvn clean test verify -Dmaven.test.failure.ignore=true

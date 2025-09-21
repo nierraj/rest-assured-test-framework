@@ -1,0 +1,92 @@
+-------------------------------------------------------------------------------
+Test set: runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 7, Errors: 0, Skipped: 0, Time elapsed: 8.886 s <<< FAILURE! -- in runner.TestRunner
+Digital Wallet API Testing.Check wallet balance -- Time elapsed: 0.344 s <<< FAILURE!
+java.lang.AssertionError: expected:<200> but was:<404>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at stepDefinitions.ApiSteps.validateStatusCode(ApiSteps.java:87)
+	at ✽.the response status code should be 200(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/digital_wallet.feature:7)
+
+Digital Wallet API Testing.Add money to wallet -- Time elapsed: 0.571 s <<< FAILURE!
+java.lang.AssertionError: expected:<200> but was:<404>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at stepDefinitions.ApiSteps.validateStatusCode(ApiSteps.java:87)
+	at ✽.the response status code should be 200(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/digital_wallet.feature:15)
+
+Digital Wallet API Testing.Transfer money between wallets -- Time elapsed: 1.123 s <<< FAILURE!
+java.lang.AssertionError: expected:<200> but was:<404>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at stepDefinitions.ApiSteps.validateStatusCode(ApiSteps.java:87)
+	at ✽.the response status code should be 200(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/digital_wallet.feature:22)
+
+Digital Wallet API Testing.Get transaction history -- Time elapsed: 0.469 s <<< FAILURE!
+java.lang.AssertionError: expected:<200> but was:<404>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at stepDefinitions.ApiSteps.validateStatusCode(ApiSteps.java:87)
+	at ✽.the response status code should be 200(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/digital_wallet.feature:29)
+
+Digital Wallet API Testing.Withdraw money from wallet -- Time elapsed: 1.041 s <<< FAILURE!
+java.lang.AssertionError: expected:<200> but was:<404>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at stepDefinitions.ApiSteps.validateStatusCode(ApiSteps.java:87)
+	at ✽.the response status code should be 200(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/digital_wallet.feature:37)
+
+User Management API Testing.Get user details -- Time elapsed: 0.323 s <<< FAILURE!
+org.junit.ComparisonFailure: 
+expected:<...pcode": "92998-3874"[
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org"]
+}> but was:<...pcode": "92998-3874"[,
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }]
+}>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at stepDefinitions.ApiSteps.validateResponse(ApiSteps.java:72)
+	at ✽.the response should match JSON file "user_response.json"(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/user_management.feature:8)
+
+User Management API Testing.Create new user -- Time elapsed: 0.530 s <<< FAILURE!
+org.junit.ComparisonFailure: 
+expected:<{
+  "[id": 11,
+  "name": "John Doe",
+  "username": "johndoe",
+  "email": "john@example.com"]
+}> but was:<{
+  "[name": "John Doe",
+  "username": "johndoe",
+  "email": "john@example.com",
+  "id": 11]
+}>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at stepDefinitions.ApiSteps.validateResponse(ApiSteps.java:72)
+	at ✽.the response should match JSON file "create_user_response.json"(file:///Users/neeraj/Study/rest-assured-test-framework/src/test/resources/features/user_management.feature:16)
+

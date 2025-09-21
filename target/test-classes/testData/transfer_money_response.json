@@ -1,0 +1,10 @@
+{
+  "transaction_id": "TXN456789012",
+  "sender_wallet_id": "WLT123456",
+  "recipient_wallet_id": "WLT789012",
+  "amount": 250.00,
+  "currency": "USD",
+  "status": "completed",
+  "timestamp": "2024-01-15T10:40:00Z",
+  "description": "Payment for services"
+}

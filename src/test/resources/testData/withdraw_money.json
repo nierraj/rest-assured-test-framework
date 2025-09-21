@@ -1,0 +1,6 @@
+{
+  "wallet_id": "WLT123456",
+  "amount": 100.00,
+  "bank_account": "ACC987654321",
+  "currency": "USD"
+}

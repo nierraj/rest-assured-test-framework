@@ -1,0 +1,9 @@
+{
+  "transaction_id": "TXN789012345",
+  "wallet_id": "WLT123456",
+  "amount": 500.00,
+  "currency": "USD",
+  "status": "success",
+  "timestamp": "2024-01-15T10:35:00Z",
+  "new_balance": "1500.00"
+}

@@ -1,0 +1,7 @@
+{
+  "wallet_id": "WLT123456",
+  "amount": 500.00,
+  "payment_method": "credit_card",
+  "card_number": "****1234",
+  "currency": "USD"
+}

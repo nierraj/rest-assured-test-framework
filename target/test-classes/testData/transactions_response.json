@@ -1,0 +1,20 @@
+{
+  "wallet_id": "WLT123456",
+  "transactions": [
+    {
+      "transaction_id": "TXN789012345",
+      "type": "credit",
+      "amount": 500.00,
+      "timestamp": "2024-01-15T10:35:00Z",
+      "description": "Money added"
+    },
+    {
+      "transaction_id": "TXN456789012",
+      "type": "debit",
+      "amount": 250.00,
+      "timestamp": "2024-01-15T10:40:00Z",
+      "description": "Transfer to WLT789012"
+    }
+  ],
+  "total_count": 2
+}

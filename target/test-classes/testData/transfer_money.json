@@ -1,0 +1,7 @@
+{
+  "sender_wallet_id": "WLT123456",
+  "recipient_wallet_id": "WLT789012",
+  "amount": 250.00,
+  "currency": "USD",
+  "description": "Payment for services"
+}
